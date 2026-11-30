@@ -1,6 +1,6 @@
 ---
 name: guizang-page-skill
-description: 将文档、文章或笔记渲染为精排单页 HTML，PDF 与长图由模型用 scripts/export.mjs 导出（页面内不再带导出按钮；不提供公众号导出，公众号排版请用 wechat-formatter）。当用户需要把文档排版成网页，或提到"排版"、"生成网页"、"做成页面"、"Page Skill"时使用。
+description: 将文档、文章或笔记渲染为精排单页 HTML，PDF 与长图由模型用 scripts/export.mjs 导出（页面内不再带导出按钮；不提供公众号导出，公众号排版请用 wechat-formatter）。当用户需要把文档排版成网页，或提到"排版"、"生成网页"、"做成页面"、"Page Skill"时使用。 不负责：横向翻页的网页 PPT（用 guizang-ppt-skill）、小红书图文与公众号封面（用 guizang-social-card-skill）、在宿主应用里新增页面、Tab 或小工具。
 ---
 
 # 归藏 Page
